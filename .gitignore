@@ -1,0 +1,6 @@
+~$*
+*.tmp
+*.pbix.bak
+.pbi/
+Thumbs.db
+Desktop.ini
