@@ -1,4 +1,4 @@
-# Affart Sales Analysis
+# 03 Affart-Sales-Analytics
 
 An interactive Power BI report exploring sales, profitability, shipping and customer purchasing patterns across four regions and 17 product subcategories.
 
